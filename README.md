@@ -44,3 +44,7 @@ Future scope:
 • Image decompression algorithm can be written.
 • Videos can be compressed by splitting them into frames.
 • GUI can be implemented to improve user accessibility.
+
+---
+
+Built by **[Pranav H](https://pranav-nexus.github.io/)** — [Portfolio](https://pranav-nexus.github.io/)
